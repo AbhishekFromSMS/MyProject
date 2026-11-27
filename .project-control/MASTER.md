@@ -1,5 +1,5 @@
 # Shop Purchase & Invoice Tracker
-Current phase: Session 07 planning corrected. Baseline commit, clean-tree inspection and explicit C-base release pending.
+Current phase: Session 07R controls synchronized. Awaiting explicit C-base release.
 Goal: offline-first responsive Web and native Android purchase tracking, with authenticated record and private photo sync at launch.
 Baseline: React/Vite/Dexie and Kotlin/Compose/Room. No application implementation or green build verified here.
 Approved roles and product decisions: DECISIONS.md. Binding acceptance: five root specifications plus recorded owner amendments, indexed in PROJECT_ANALYSIS.md.
@@ -10,3 +10,4 @@ This file owns phase, active assignments and last-green pointer. For each releas
 Next owner action and exact prompt: NEXT_ACTION.md.
 Session 04: original specs/control snapshot d7fbd3f7be2aa6ed8a0f60561d9292b1a327da75. CONTROL.md records worktree paths, isolation, commands and evidence. ownership.json holds custody and releases.
 Session 05: TASKS.json indexes proposed subtasks and acceptance lines. SCHEDULE.md explains batches, evidence gates and PM snapshot.
+Session 07R: from df602cf4d8ded88132c68c745a8595af354d6a35, seven reviewed controls committed at 5c91510fb631f933b92cd12f398c1e497cf1f89d. git merge --ff-only synchronized integration and both parked branches. git worktree list --porcelain, git rev-parse codex/integration and git status --short --branch --untracked-files=all confirmed four matching tips and three clean checkouts at the paths in CONTROL. Configured primary hook passed. Ownership suite 11/11. Schedule: 63 unique tasks, 26 parents, 61 pending, two blocked. Dependency existence, topological sort, criterion unions, lane custody and empty releases passed. This evidence checkpoint follows the controls commit. Resolve its full SHA per NEXT_ACTION.
