@@ -14,3 +14,4 @@ Session 07R: from df602cf4d8ded88132c68c745a8595af354d6a35, seven reviewed contr
 
 C-base submitted for Owner contract review at be1b7cf4135b6ef88bc6b91609b40910d78aa634. Clean ticket tree and seven-path ownership pass; evidence in checkpoints/C-base.md.
 Owner approved be1b7cf4135b6ef88bc6b91609b40910d78aa634. Tested integration 252149b7d765475037dca8e850eed029380cdfd3. Contract files match the approved tree. See checkpoints/C-base.md for commands and results.
+PRIVACY-01 sanitized baseline 5d0180cb467d688d33e8eafbeaacc8b57a4b1bb8. Historical evidence describes original runs. All 11 mapped trees and parent sets verified. Local recovery remains private.
