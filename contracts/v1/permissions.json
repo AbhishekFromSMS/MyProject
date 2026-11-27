@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "shared": [
+    "bill.create",
+    "photo.attach",
+    "seller.inlineCreate",
+    "product.inlineCreate",
+    "purchaseRate.view",
+    "mrp.view",
+    "conflict.view"
+  ],
+  "scopedHistory": [
+    "bill.view",
+    "photo.view"
+  ],
+  "ownerOnly": [
+    "bill.delete",
+    "conflict.resolve",
+    "shop.edit",
+    "settings.edit",
+    "window.edit",
+    "slab.edit",
+    "unit.manage",
+    "device.manage",
+    "member.manage",
+    "report.export",
+    "backup.export",
+    "backup.restore",
+    "seller.edit",
+    "seller.delete",
+    "product.manage",
+    "classification.manage"
+  ],
+  "staffConditional": {
+    "bill.edit": "verifiedConfiguredWindow"
+  },
+  "pin": {
+    "digits": 4,
+    "distinct": true,
+    "masked": true,
+    "throttle": true,
+    "storage": "separate device-local salted verifiers",
+    "transitions": {
+      "locked": {
+        "loginVerified": "staff"
+      },
+      "staff": {
+        "ownerVerifiedOnEnter": "owner"
+      },
+      "owner": {
+        "screenOff": "staff"
+      }
+    },
+    "endSession": [
+      "removedFromRecents",
+      "coldStart"
+    ],
+    "ownerPersistence": false
+  },
+  "pending": [
+    "recovery verification",
+    "default edit window",
+    "offline window authorization and clock trust",
+    "staff history range"
+  ]
+}

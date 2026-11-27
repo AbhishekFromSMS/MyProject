@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "snapshot": {
+    "version": 1,
+    "shops": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Demo shop"
+      }
+    ],
+    "memberships": [
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "subject": "demo-user",
+        "role": "staff"
+      }
+    ],
+    "devices": [
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "membership": "00000000-0000-4000-8000-000000000002",
+        "name": "Fixture device"
+      }
+    ],
+    "settings": [
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "staffWindowMinutes": null
+      }
+    ],
+    "companies": [],
+    "categories": [],
+    "units": [
+      {
+        "id": "00000000-0000-4000-8000-000000000200",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "pcs",
+        "name": "Pieces",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000201",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "cs",
+        "name": "Case",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000202",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "box",
+        "name": "Box",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000203",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "pkt",
+        "name": "Packet",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000204",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "kg",
+        "name": "Kilogram",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000205",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "gm",
+        "name": "Gram",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000206",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "ltr",
+        "name": "Litre",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000207",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "ml",
+        "name": "Millilitre",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000208",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "bag",
+        "name": "Bag",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000209",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "tin",
+        "name": "Tin",
+        "starter": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000210",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "symbol": "dz",
+        "name": "Dozen",
+        "starter": true
+      }
+    ],
+    "sellers": [
+      {
+        "id": "00000000-0000-4000-8000-000000000100",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Cash Purchase (Default)",
+        "address": "Cash counter",
+        "gstin": null,
+        "phone": null,
+        "cash": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000101",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 1",
+        "address": "Demo Market 1, Varanasi",
+        "gstin": "09AAAAA0001A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000102",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 2",
+        "address": "Demo Market 2, Varanasi",
+        "gstin": "09AAAAA0002A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000103",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 3",
+        "address": "Demo Market 3, Varanasi",
+        "gstin": "09AAAAA0003A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000104",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 4",
+        "address": "Demo Market 4, Varanasi",
+        "gstin": "09AAAAA0004A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000105",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 5",
+        "address": "Demo Market 5, Varanasi",
+        "gstin": "09AAAAA0005A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000106",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 6",
+        "address": "Demo Market 6, Varanasi",
+        "gstin": "09AAAAA0006A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000107",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 7",
+        "address": "Demo Market 7, Varanasi",
+        "gstin": "09AAAAA0007A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000108",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 8",
+        "address": "Demo Market 8, Varanasi",
+        "gstin": "09AAAAA0008A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000109",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 9",
+        "address": "Demo Market 9, Varanasi",
+        "gstin": "09AAAAA0009A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000110",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 10",
+        "address": "Demo Market 10, Varanasi",
+        "gstin": "09AAAAA0010A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000111",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 11",
+        "address": "Demo Market 11, Varanasi",
+        "gstin": "09AAAAA0011A1Z0",
+        "phone": null,
+        "cash": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000112",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample Kashi Wholesale 12",
+        "address": "Demo Market 12, Varanasi",
+        "gstin": "09AAAAA0012A1Z0",
+        "phone": null,
+        "cash": false
+      }
+    ],
+    "products": [
+      {
+        "id": "00000000-0000-4000-8000-000000000005",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "name": "Sample tea",
+        "code": "PRD-0001",
+        "sku": null,
+        "barcode": null,
+        "aliases": [
+          "Tea"
+        ],
+        "company": null,
+        "category": null,
+        "unit": "00000000-0000-4000-8000-000000000201",
+        "packs": [
+          {
+            "unit": "pcs",
+            "count": "12"
+          }
+        ],
+        "slab": "0",
+        "mrpPaise": 5000
+      }
+    ],
+    "bills": [
+      {
+        "id": "00000000-0000-4000-8000-000000000006",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "seller": "00000000-0000-4000-8000-000000000101",
+        "sellerSnapshot": {
+          "name": "Sample Kashi Wholesale 1",
+          "address": "Demo Market 1, Varanasi",
+          "gstin": "09AAAAA0001A1Z0"
+        },
+        "invoice": "0007",
+        "date": "2026-11-27",
+        "mode": "GST",
+        "discountPaise": 0,
+        "taxablePaise": 150,
+        "cgstPaise": 0,
+        "sgstPaise": 0,
+        "payablePaise": 150
+      }
+    ],
+    "lines": [
+      {
+        "id": "00000000-0000-4000-8000-000000000007",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "bill": "00000000-0000-4000-8000-000000000006",
+        "product": "00000000-0000-4000-8000-000000000005",
+        "position": 0,
+        "nameSnapshot": "Sample tea",
+        "codeSnapshot": "PRD-0001",
+        "unitSnapshot": "cs",
+        "packSnapshot": [
+          {
+            "unit": "pcs",
+            "count": "12"
+          }
+        ],
+        "quantity": "1.5",
+        "slab": "0",
+        "inclusive": false,
+        "input": "NET_RATE",
+        "enteredRatePaise": "100",
+        "enteredAmountPaise": null,
+        "taxablePaise": 150,
+        "cgstPaise": 0,
+        "sgstPaise": 0
+      }
+    ],
+    "priceHistory": [
+      {
+        "id": "00000000-0000-4000-8000-000000000008",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "bill": "00000000-0000-4000-8000-000000000006",
+        "line": "00000000-0000-4000-8000-000000000007",
+        "product": "00000000-0000-4000-8000-000000000005",
+        "seller": "00000000-0000-4000-8000-000000000101",
+        "mrpPaise": 5000
+      }
+    ],
+    "attachments": [
+      {
+        "id": "00000000-0000-4000-8000-000000000009",
+        "shopId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "deleted": false,
+        "bill": "00000000-0000-4000-8000-000000000006",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "mime": "image/webp",
+        "sizeBytes": 1234,
+        "access": "private"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "name": "inclusive final amount",
+      "valid": true,
+      "set": {
+        "lines.0.input": "FINAL_AMOUNT",
+        "lines.0.inclusive": true,
+        "lines.0.enteredRatePaise": null,
+        "lines.0.enteredAmountPaise": 150
+      }
+    },
+    {
+      "name": "cross shop",
+      "valid": false,
+      "set": {
+        "attachments.0.shopId": "00000000-0000-4000-8000-000000000099"
+      }
+    },
+    {
+      "name": "public photo",
+      "valid": false,
+      "set": {
+        "attachments.0.access": "public"
+      }
+    },
+    {
+      "name": "overflow",
+      "valid": false,
+      "set": {
+        "products.0.mrpPaise": 1000000000000
+      }
+    },
+    {
+      "name": "float quantity",
+      "valid": false,
+      "set": {
+        "lines.0.quantity": 1.5
+      }
+    },
+    {
+      "name": "zero pack",
+      "valid": false,
+      "set": {
+        "products.0.packs.0.count": "0"
+      }
+    },
+    {
+      "name": "unknown product",
+      "valid": false,
+      "set": {
+        "lines.0.product": "00000000-0000-4000-8000-000000000055"
+      }
+    },
+    {
+      "name": "two inputs",
+      "valid": false,
+      "set": {
+        "lines.0.enteredAmountPaise": 100
+      }
+    },
+    {
+      "name": "unknown version",
+      "valid": false,
+      "set": {
+        "version": 2
+      }
+    },
+    {
+      "name": "blank classification valid",
+      "valid": true,
+      "set": {}
+    },
+    {
+      "name": "seller tombstone",
+      "valid": true,
+      "set": {
+        "sellers.1.deleted": true,
+        "sellers.1.revision": 2
+      }
+    },
+    {
+      "name": "catalog rename and pack change retain history",
+      "valid": true,
+      "set": {
+        "products.0.name": "Updated tea",
+        "products.0.packs.0.count": "24",
+        "sellers.1.name": "Updated supplier"
+      }
+    },
+    {
+      "name": "inclusive amount requires entered paise",
+      "valid": false,
+      "set": {
+        "lines.0.input": "FINAL_AMOUNT",
+        "lines.0.enteredRatePaise": null
+      }
+    },
+    {
+      "name": "protected Cash tombstone",
+      "valid": false,
+      "set": {
+        "sellers.0.deleted": true
+      }
+    },
+    {
+      "name": "unknown future field",
+      "valid": false,
+      "set": {
+        "products.0.future": true
+      }
+    },
+    {
+      "name": "negative revision",
+      "valid": false,
+      "set": {
+        "products.0.revision": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "schema": "schema.json",
+  "seeds": "seeds.json",
+  "permissions": "permissions.json",
+  "fixtures": "fixtures.json",
+  "valid": [
+    "inclusive final amount",
+    "blank classification valid",
+    "seller tombstone",
+    "catalog rename and pack change retain history"
+  ],
+  "invalid": [
+    "cross shop",
+    "public photo",
+    "overflow",
+    "float quantity",
+    "zero pack",
+    "unknown product",
+    "two inputs",
+    "unknown version",
+    "inclusive amount requires entered paise",
+    "protected Cash tombstone",
+    "unknown future field",
+    "negative revision"
+  ]
+}

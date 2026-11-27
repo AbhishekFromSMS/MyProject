@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "sellers": [
+    {
+      "id": "00000000-0000-4000-8000-000000000100",
+      "name": "Cash Purchase (Default)",
+      "address": "Cash counter",
+      "gstin": null,
+      "phone": null,
+      "cash": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000101",
+      "name": "Sample Kashi Wholesale 1",
+      "address": "Demo Market 1, Varanasi",
+      "gstin": "09AAAAA0001A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "name": "Sample Kashi Wholesale 2",
+      "address": "Demo Market 2, Varanasi",
+      "gstin": "09AAAAA0002A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000103",
+      "name": "Sample Kashi Wholesale 3",
+      "address": "Demo Market 3, Varanasi",
+      "gstin": "09AAAAA0003A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000104",
+      "name": "Sample Kashi Wholesale 4",
+      "address": "Demo Market 4, Varanasi",
+      "gstin": "09AAAAA0004A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000105",
+      "name": "Sample Kashi Wholesale 5",
+      "address": "Demo Market 5, Varanasi",
+      "gstin": "09AAAAA0005A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000106",
+      "name": "Sample Kashi Wholesale 6",
+      "address": "Demo Market 6, Varanasi",
+      "gstin": "09AAAAA0006A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000107",
+      "name": "Sample Kashi Wholesale 7",
+      "address": "Demo Market 7, Varanasi",
+      "gstin": "09AAAAA0007A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000108",
+      "name": "Sample Kashi Wholesale 8",
+      "address": "Demo Market 8, Varanasi",
+      "gstin": "09AAAAA0008A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000109",
+      "name": "Sample Kashi Wholesale 9",
+      "address": "Demo Market 9, Varanasi",
+      "gstin": "09AAAAA0009A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000110",
+      "name": "Sample Kashi Wholesale 10",
+      "address": "Demo Market 10, Varanasi",
+      "gstin": "09AAAAA0010A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000111",
+      "name": "Sample Kashi Wholesale 11",
+      "address": "Demo Market 11, Varanasi",
+      "gstin": "09AAAAA0011A1Z0",
+      "phone": null,
+      "cash": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000112",
+      "name": "Sample Kashi Wholesale 12",
+      "address": "Demo Market 12, Varanasi",
+      "gstin": "09AAAAA0012A1Z0",
+      "phone": null,
+      "cash": false
+    }
+  ],
+  "units": [
+    {
+      "id": "00000000-0000-4000-8000-000000000200",
+      "symbol": "pcs",
+      "name": "Pieces",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000201",
+      "symbol": "cs",
+      "name": "Case",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000202",
+      "symbol": "box",
+      "name": "Box",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000203",
+      "symbol": "pkt",
+      "name": "Packet",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000204",
+      "symbol": "kg",
+      "name": "Kilogram",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000205",
+      "symbol": "gm",
+      "name": "Gram",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000206",
+      "symbol": "ltr",
+      "name": "Litre",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000207",
+      "symbol": "ml",
+      "name": "Millilitre",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000208",
+      "symbol": "bag",
+      "name": "Bag",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000209",
+      "symbol": "tin",
+      "name": "Tin",
+      "starter": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000210",
+      "symbol": "dz",
+      "name": "Dozen",
+      "starter": true
+    }
+  ]
+}

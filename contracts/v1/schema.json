@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "common": {
+    "id": "uuid",
+    "shopId": "uuid",
+    "revision": "positive",
+    "deleted": "bool"
+  },
+  "enums": {
+    "role": [
+      "owner",
+      "staff"
+    ],
+    "billMode": [
+      "GST",
+      "CASH"
+    ],
+    "input": [
+      "NET_RATE",
+      "FINAL_AMOUNT"
+    ],
+    "mime": [
+      "image/jpeg",
+      "image/webp"
+    ],
+    "access": [
+      "private"
+    ]
+  },
+  "objects": {
+    "pack": {
+      "unit": "text",
+      "count": "quantity"
+    },
+    "sellerSnapshot": {
+      "name": "text",
+      "address": "text",
+      "gstin": "gstin?"
+    }
+  },
+  "entities": {
+    "shops": {
+      "name": "text"
+    },
+    "memberships": {
+      "subject": "text",
+      "role": "role"
+    },
+    "devices": {
+      "membership": "ref.memberships",
+      "name": "text"
+    },
+    "settings": {
+      "staffWindowMinutes": "int?"
+    },
+    "companies": {
+      "name": "text"
+    },
+    "categories": {
+      "name": "text"
+    },
+    "units": {
+      "name": "text",
+      "symbol": "text",
+      "starter": "bool"
+    },
+    "sellers": {
+      "name": "text",
+      "address": "text",
+      "gstin": "gstin?",
+      "phone": "text?",
+      "cash": "bool"
+    },
+    "products": {
+      "name": "text",
+      "code": "code",
+      "sku": "text?",
+      "barcode": "text?",
+      "aliases": "text[]",
+      "company": "ref.companies?",
+      "category": "ref.categories?",
+      "unit": "ref.units",
+      "packs": "pack[]",
+      "slab": "percent?",
+      "mrpPaise": "money"
+    },
+    "bills": {
+      "seller": "ref.sellers",
+      "sellerSnapshot": "sellerSnapshot",
+      "invoice": "text",
+      "date": "date",
+      "mode": "billMode",
+      "discountPaise": "money",
+      "taxablePaise": "money",
+      "cgstPaise": "money",
+      "sgstPaise": "money",
+      "payablePaise": "money"
+    },
+    "lines": {
+      "bill": "ref.bills",
+      "product": "ref.products",
+      "position": "int",
+      "nameSnapshot": "text",
+      "codeSnapshot": "code",
+      "unitSnapshot": "text",
+      "packSnapshot": "pack[]",
+      "quantity": "quantity",
+      "slab": "percent?",
+      "inclusive": "bool",
+      "input": "input",
+      "enteredRatePaise": "decimal?",
+      "enteredAmountPaise": "money?",
+      "taxablePaise": "money",
+      "cgstPaise": "money",
+      "sgstPaise": "money"
+    },
+    "priceHistory": {
+      "bill": "ref.bills",
+      "line": "ref.lines",
+      "product": "ref.products",
+      "seller": "ref.sellers",
+      "mrpPaise": "money"
+    },
+    "attachments": {
+      "bill": "ref.bills",
+      "sha256": "hash",
+      "mime": "mime",
+      "sizeBytes": "positive",
+      "access": "access"
+    }
+  },
+  "moneyMax": 999999999999
+}
