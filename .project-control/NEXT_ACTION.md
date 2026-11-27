@@ -1,12 +1,6 @@
-# C-base owner release pending
+# C-base contract review pending
 
-Session 07R verified clean synchronization of reviewed controls at 5c91510fb631f933b92cd12f398c1e497cf1f89d (paths and checks in CONTROL and MASTER). The proposed release base is the evidence checkpoint directly following that commit. Resolve with git rev-parse codex/integration and confirm main and both clean parked tips match the full SHA given in the owner release request.
-
-## C-base release proposal (awaiting owner approval)
-
-Codex worktree C:\Users\Abhishek\.codex\worktrees\shop-codex\MyProject, proposed branch codex/C-base. Use the verified evidence checkpoint SHA above. Request explicit Owner release for that SHA and only contracts/v1/schema.json, contracts/v1/seeds.json, contracts/v1/permissions.json, contracts/v1/fixtures.json, contracts/v1/manifest.json, contracts/v1/validate.py and contracts/v1/README.md. Record active release in ownership.json, MASTER and checkpoint per CONTROL before edits.
-
-Codex prompt after C-base release: verify branch, base and scope; implement platform-neutral versioned entities, nullable classifications, aliases, packs, price history, private attachment metadata, shop scope, revisions/tombstones, immutable IDs/display collision, exact quantities and bounded integer paise, both input modes and compatibility. TKT-003 lines 94–98 specifies protected Cash default + 12 ordinary starter sellers and 11 units (pcs, cs, box, pkt, kg, gm, ltr, ml, bag, tin, dz). Use stable seed IDs and synthetic identities; test re-run, deletion and historical snapshots. Implement Owner/Staff commit-time matrix and PIN lifecycle per decisions; explicitly gate recovery, default window and offline authorization. Supply valid/invalid fixture manifest and standard-library validator; run python contracts/v1/validate.py plus ownership checks. Return exact SHA, paths, criterion evidence, failed checks and next command. Obtain owner contract approval; integrate exact reviewed SHA per CONTROL and record matching revisions in clean worktrees. Keep math/report/archive/wire policy decisions at their own gates.
+Owner released seven paths from 6fdbe69da6c1e5d5a490012eaf824b5276fc810e. Review codex/C-base at be1b7cf4135b6ef88bc6b91609b40910d78aa634 in the Codex worktree identified in MASTER. See checkpoints/C-base.md and contracts/v1/README.md in that checkout. Approve this exact contract revision for integration or request changes. After approval follow CONTROL integration and record promoted revisions. W001 and A001 require separate releases.
 
 ## Separate bootstrap proposals (inactive)
 

@@ -31,7 +31,7 @@
 "027": {"objective": "Companies and Categories", "criteria": [433], "feature": "`F-25`", "priority": "unspecified in ticket", "upstream": ["002", "008", "013", "017"]}
 },
 "tasks": [
-{"id": "C-base", "parent": "TKT-002", "lane": "C", "requires": [], "criteria": [], "test": "Publish reviewable ID, seed, role, schema and persistence examples with a version manifest.", "gate": "Verified clean synchronized controls baseline and explicit scoped owner release", "status": "Blocked"},
+{"id": "C-base", "parent": "TKT-002", "lane": "C", "requires": [], "criteria": [], "test": "Publish reviewable ID, seed, role, schema and persistence examples with a version manifest.", "gate": "Verified clean synchronized controls baseline and explicit scoped owner release", "status": "Review", "branch": "codex/C-base", "testedRevision": "be1b7cf4135b6ef88bc6b91609b40910d78aa634", "checkpoint": ".project-control/checkpoints/C-base.md"},
 {"id": "C-math", "parent": "TKT-005", "lane": "C", "requires": ["C-base"], "criteria": [], "test": "Publish paise, pack, cash and collision golden vectors.", "gate": "mixed residual/tie and precision", "status": "Pending"},
 {"id": "C-report", "parent": "TKT-015", "lane": "C", "requires": ["C-math"], "criteria": [], "test": "Publish synthetic XLSX/PDF expected rows and format-specific goldens.", "gate": "PD-05 separate cash report; F-03 format-specific discount, rounding and continuation goldens", "status": "Pending"},
 {"id": "C-archive", "parent": "TKT-017", "lane": "C", "requires": ["C-base"], "criteria": [], "test": "Publish archive version, legacy, corrupt and media examples.", "gate": "SD-04 encryption, recovery and legacy media; F-08 bounded memory on large media archives", "status": "Pending"},
