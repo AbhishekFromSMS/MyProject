@@ -25,4 +25,3 @@ Install seeds.json transactionally once per shop and set seed_initialized in the
 Apply permissions.json at commit using current session state. Deny unknown actions. Resolve Staff bill-edit authorization only with verified configured window and trusted time. History reads use the approved scope. Authenticate membership and enforce the action independently on the server. A local PIN authorizes device-local actions only. Setup requires distinct masked four-digit Login and Owner PINs, separately salted local verifiers, throttling and explicit Enter on elevation. Keep Owner state in memory. Screen-off drops Owner, Recents removal ends login. Recovery verification, Staff history range, default window and offline authorization remain gated. Keep queued work on cloud-session expiry.
 
 Contract approval precedes integration. C-math, C-report, C-archive and C-wire retain their separate policy decisions.
-
