@@ -1,0 +1,7 @@
+# Universal entry
+1. Read MASTER.md for live state and NEXT_ACTION.md for the authorized planning sequence. A future prompt is activated by the owner.
+2. For PM recovery open PM_HANDOVER.md. For interruption, handoff, change or regression open the matching CONTROL.md section. For a developer task read its linked checkpoint before touching code.
+3. Find the ticket in PROJECT_ANALYSIS.md, then read the exact acceptance and dependency sections in Feature_Ticket_List.md and referenced root specs. Search IDs in DECISIONS.md and PENDING_DECISIONS.md. Consult CONTRACT_PLAN.md or PARALLEL_PLAN.md only for relevant interfaces or proposed boundaries.
+4. Use rg -n on ticket IDs, symbols and affected paths. Inspect matching sections and scoped git diffs. Avoid re-reading unchanged files or scanning the entire tree. For each implemented module add one locator to PROJECT_ANALYSIS.md (ticket, path/entry symbol, acceptance section, fixture/test path). Reuse that row as the module evolves.
+5. Keep checkpoints to changed facts and references. Refresh at verified milestones, before risky changes, handoff, repeated context searches, unclear recall or usage warnings. Start a fresh session once the checkpoint is cheaper to load than reconstructing history. No exact token counter required.
+6. Cite original spec section and dated owner decision/source for each amended criterion. Label verified facts with evidence; label proposals, assumptions and unverified reports explicitly. Only owner approval changes requirements.
