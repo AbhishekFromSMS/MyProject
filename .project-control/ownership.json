@@ -26,5 +26,22 @@
       "owner": "antigravity"
     }
   ],
-  "releases": []
+  "releases": [
+    {
+      "branch": "codex/C-base",
+      "status": "active",
+      "base": "6fdbe69da6c1e5d5a490012eaf824b5276fc810e",
+      "owner": "codex",
+      "paths": [
+        "contracts/v1/schema.json",
+        "contracts/v1/seeds.json",
+        "contracts/v1/permissions.json",
+        "contracts/v1/fixtures.json",
+        "contracts/v1/manifest.json",
+        "contracts/v1/validate.py",
+        "contracts/v1/README.md"
+      ],
+      "worktree": "C:/Users/Abhishek/.codex/worktrees/shop-codex/MyProject"
+    }
+  ]
 }

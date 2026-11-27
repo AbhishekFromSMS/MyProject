@@ -1,13 +1,14 @@
 # Shop Purchase & Invoice Tracker
-Current phase: Session 07R controls synchronized. Awaiting explicit C-base release.
+Current phase: Session 07R controls synchronized. C-base released for implementation.
 Goal: offline-first responsive Web and native Android purchase tracking, with authenticated record and private photo sync at launch.
 Baseline: React/Vite/Dexie and Kotlin/Compose/Room. No application implementation or green build verified here.
 Approved roles and product decisions: DECISIONS.md. Binding acceptance: five root specifications plus recorded owner amendments, indexed in PROJECT_ANALYSIS.md.
 CONTRACT_PLAN.md and PARALLEL_PLAN.md are proposals. Provider and ticket gates remain open in PENDING_DECISIONS.md.
-Active development assignments: none. Antigravity inactive. Last-green application revision: unestablished.
+Active assignment: Codex C-base on codex/C-base, C:/Users/Abhishek/.codex/worktrees/shop-codex/MyProject, base 6fdbe69da6c1e5d5a490012eaf824b5276fc810e. Exact paths in ownership.json and checkpoints/C-base.md. Antigravity inactive. Last-green application revision: unestablished.
 Session 03 evidence: START_HERE.md, CONTROL.md and PM_HANDOVER.md. CONTROL includes four hypothetical recovery checks.
 This file owns phase, active assignments and last-green pointer. For each released task record ticket, writer/status, exact paths, branch/worktree, base and checkpoint reference here.
 Next owner action and exact prompt: NEXT_ACTION.md.
 Session 04: original specs/control snapshot d7fbd3f7be2aa6ed8a0f60561d9292b1a327da75. CONTROL.md records worktree paths, isolation, commands and evidence. ownership.json holds custody and releases.
 Session 05: TASKS.json indexes proposed subtasks and acceptance lines. SCHEDULE.md explains batches, evidence gates and PM snapshot.
 Session 07R: from df602cf4d8ded88132c68c745a8595af354d6a35, seven reviewed controls committed at 5c91510fb631f933b92cd12f398c1e497cf1f89d. git merge --ff-only synchronized integration and both parked branches. git worktree list --porcelain, git rev-parse codex/integration and git status --short --branch --untracked-files=all confirmed four matching tips and three clean checkouts at the paths in CONTROL. Configured primary hook passed. Ownership suite 11/11. Schedule: 63 unique tasks, 26 parents, 61 pending, two blocked. Dependency existence, topological sort, criterion unions, lane custody and empty releases passed. This evidence checkpoint follows the controls commit. Resolve its full SHA per NEXT_ACTION.
+
