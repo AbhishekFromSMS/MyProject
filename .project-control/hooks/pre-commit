@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+controls=$(cd "$(dirname "$0")/.." && pwd -P)
+primary=$(cd "$controls/.." && pwd -P)
+tree=$(cd "$(git rev-parse --show-toplevel)" && pwd -P)
+if [ "$tree" = "$primary" ]; then
+    case "$(git branch --show-current)" in
+        main|codex/integration) exit 0 ;;
+    esac
+fi
+exec python "$controls/check_ownership.py" "$tree"

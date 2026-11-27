@@ -1,0 +1,30 @@
+{
+  "custody": [
+    {
+      "paths": [
+        "web/",
+        "backend/",
+        "contracts/",
+        "security/",
+        "integration/",
+        ".project-control/",
+        ".gitignore",
+        ".gitattributes",
+        "README.md",
+        "Feature_Ticket_List.md",
+        "Frontend_Specification_Document.md",
+        "Product_Requirements_Document.md",
+        "Security_and_Access_Document.md",
+        "Technical_Architecture_Document.md"
+      ],
+      "owner": "codex"
+    },
+    {
+      "paths": [
+        "android/"
+      ],
+      "owner": "antigravity"
+    }
+  ],
+  "releases": []
+}
