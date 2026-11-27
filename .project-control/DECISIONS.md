@@ -15,3 +15,9 @@ Session 02 owner reply “All A approved” confirms exactly these six choices:
 | PD-04 | Net Rate or post-discount Final Amount; no separate line-discount field. Retain bill-level rupee discount. |
 | MATH-01 | Group same-rate lines before rounding each component per slab. Preserve inclusive Final Amount; taxable absorbs residual paisa. |
 | SYNC-01 | Staff may view conflicts; only Owner chooses surviving version. |
+
+## Session 06 owner decisions recorded 2026-11-27
+
+PD-02 Owner edits the shop profile in settings. PD-08 preload sellers; Owner can edit or soft-delete ordinary sellers while preserving historical references. TD-04 use Zustand on Web. ENV-01 test native Android on physical hardware via USB debugging. PLAN-01 approves scheduling and dependency corrections. GIT-01 approves safe local commits and worktree synchronization. Scope excludes unrelated policy changes and developer releases.
+
+F-02 Technical Architecture §5 canonical entities supersede incompatible legacy ticket database sketches; versioned C-base mapping requires review. F-05 SYNC-01 supersedes timestamp-based silent conflict resolution (Technical Architecture line 191). F-10 PD-07/TD-03 separates immutable internal identity from reconciled PRD display code and optional SKU/barcode. F-11 Security lines 54, 90 and 113 permit active Owner/Staff inline Seller creation, reserve edits and soft-delete for Owner, and preserve bill snapshots.

@@ -14,3 +14,5 @@ Allocate only owner-released work with dependencies satisfied, explicit acceptan
 ## Universal PM resume prompt
 Act as Project Manager for Shop Purchase & Invoice Tracker. Read .project-control/START_HERE.md, MASTER.md, NEXT_ACTION.md and PM_HANDOVER.md. Verify current evidence and load only linked decisions, gates or checkpoints needed for this action. Separate verified progress from agent reports, proposals and unknowns. Tell me in simple Hinglish what is complete, what needs my decision, who acts next and the exact prompt to use. Preserve approvals and exclusive ownership.
 For Session 04 recovery verify git worktree list against CONTROL.md and check ownership.json in the original checkout before any release or transfer. Use the trusted validator again before integration.
+For Session 05 onward, inspect TASKS.json for task state and SCHEDULE.md for transition evidence, batch gates and deferred parent checks. Verify releases against ownership.json and MASTER before giving a developer prompt.
+Session 07 supersedes Session 06 startup. Follow NEXT_ACTION for Git recovery and the C-base release gate; see SCHEDULE for finding dispositions.
